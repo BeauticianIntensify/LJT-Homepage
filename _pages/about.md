@@ -24,10 +24,10 @@ My research focuses on natural language processing and machine learning. My rese
 - **Research Intern, Tencent WXG**, June 2024–September 2024. Advisor: Zifei Shan.
 - **Research Intern, Shanghai AI Lab**, June 2023–December 2023. Advisor: Prof. Yu Cheng.
 
-## Skills
+## Skills and Research Interests
 
 - **Research focus:** Natural Language Processing; Machine Learning.
-- **Research interests and expertise:** LLM Reasoning and Reinforcement Learning; Hallucination in Vision-Language Models (VLM); LLM Truthfulness and Interpretability.
+- **Research interests:** LLM Reasoning and Reinforcement Learning; Hallucination in Vision-Language Models (VLM); LLM Truthfulness and Interpretability.
 
 ## Awards and Honors
 
