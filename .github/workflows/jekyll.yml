@@ -18,6 +18,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-24.04
+    outputs:
+      pages_configured: ${{ steps.pages.outcome }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
@@ -50,7 +52,7 @@ jobs:
         uses: actions/upload-pages-artifact@v5.0.0
 
   deploy:
-    if: steps.pages.outcome == 'success'
+    if: needs.build.outputs.pages_configured == 'success'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
