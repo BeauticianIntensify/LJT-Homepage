@@ -34,6 +34,12 @@ future                   : true
 read_more                : "disabled"
 talkmap_link             : false
 
+# Reading Files
+include:
+  - .htaccess
+  - _pages
+  - files
+
 # Conversion / Markdown
 markdown: kramdown
 highlighter: rouge
